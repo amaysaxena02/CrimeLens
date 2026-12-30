@@ -1,0 +1,67 @@
+    # Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw dataset and processed data
+/Sentrion_data/Raw/
+/Sentrion_data/Processed/
+
+# Video files
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.webm
+
+# Model checkpoints and cached features
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Generated outputs and training logs
+/outputs/
+/logs/
+/runs/
+wandb/
+
+# Frontend dependencies and builds
+node_modules/
+/frontend/dist/
+/frontend/build/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

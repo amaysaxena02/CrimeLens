@@ -1,0 +1,38 @@
+# Crime and Incident Detection — Python 3.11 or 3.12
+# Install CUDA-enabled torch and torchvision separately using the official
+# PyTorch installation selector BEFORE installing this file.
+# https://pytorch.org/get-started/locally/
+
+# Deep learning
+torch>=2.5,<3
+torchvision>=0.20,<1
+
+# Video processing and data preparation
+opencv-python>=4.10,<5
+numpy>=1.26,<3
+pandas>=2.2,<3
+Pillow>=10.4,<13
+
+# Evaluation and visualization
+scikit-learn>=1.5,<2
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+
+# Training utilities
+tqdm>=4.66,<5
+PyYAML>=6.0,<7
+tensorboard>=2.18,<3
+
+# Jupyter development
+jupyterlab>=4.2,<5
+ipykernel>=6.29,<8
+
+# Prototype dashboard and API
+streamlit>=1.40,<2
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+python-multipart>=0.0.18,<1
+SQLAlchemy>=2.0,<3
+
+# Testing
+pytest>=8.3,<10
