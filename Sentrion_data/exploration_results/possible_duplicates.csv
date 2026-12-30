@@ -1,1 +1,1 @@
-class,video_name,video_path,sha256
+video_name,class,class_id,video_path,size_bytes,fps,frame_count,width,height,duration_sec,readable,usable,sha256

@@ -1,7 +1,7 @@
-class,video_count,percentage
-Normal,300,42.86
-Fighting,50,7.14
-RoadAccidents,150,21.43
-Shooting,50,7.14
-Stealing,100,14.29
-Vandalism,50,7.14
+class,video_count,usable_count,median_duration_sec,total_duration_sec
+Normal,300,300,67.6,78579.23333333334
+Fighting,50,50,117.80000000000001,8629.833333333334
+RoadAccidents,150,150,41.733333333333334,8695.766666666666
+Shooting,50,50,59.86666666666667,4915.766666666666
+Stealing,100,100,106.01666666666667,15580.533333333333
+Vandalism,50,50,64.8,4905.4
